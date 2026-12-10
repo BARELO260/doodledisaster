@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GENERADO por server/scripts-gen-phrases.ts. No editar a mano. -->
+<resources>
+    <string-array name="phrases_animals">
+        <item>Un chien avec des lunettes de soleil</item>
+        <item>Un escargot qui gagne une course</item>
+        <item>Un manchot qui conduit un bus</item>
+        <item>Une girafe coincée dans un ascenseur</item>
+        <item>Une pieuvre qui sert le thé à huit invités</item>
+        <item>Un troupeau de moutons qui forme une pyramide</item>
+    </string-array>
+    <string-array name="phrases_absurd">
+        <item>Un sandwich volant</item>
+        <item>Un nuage pluvieux en chaussettes</item>
+        <item>Un dragon qui a peur de son propre feu</item>
+        <item>Un robot qui apprend à danser très mal</item>
+        <item>Une montagne qui éternue des confettis pendant un orage</item>
+        <item>La lune qui demande son chemin au soleil</item>
+    </string-array>
+    <string-array name="phrases_movies">
+        <item>Un pirate qui a peur de l\'eau</item>
+        <item>Un super-héros qui ne sait pas voler</item>
+        <item>Un détective qui poursuit une pizza en fuite</item>
+        <item>Des astronautes qui pique-niquent sur Mars</item>
+        <item>Un château hanté où les fantômes font grève</item>
+        <item>Un agent secret coincé dans un bain moussant</item>
+    </string-array>
+    <string-array name="phrases_food">
+        <item>Une pizza avec un visage souriant</item>
+        <item>Une glace qui fond au soleil</item>
+        <item>Un hamburger qui s\'enfuit devant un géant affamé</item>
+        <item>Une pastèque en maillot de bain</item>
+        <item>Un chef qui affronte un monstre de crêpes</item>
+        <item>Une famille de tacos en vacances à la plage</item>
+    </string-array>
+    <string-array name="phrases_objects">
+        <item>Un parapluie cassé</item>
+        <item>Un vélo aux roues carrées</item>
+        <item>Une lampe qui lit une histoire du soir</item>
+        <item>Une valise qui part en vacances toute seule</item>
+        <item>Une horloge qui manque de temps</item>
+        <item>Un aspirateur qui promène un minuscule chiot</item>
+    </string-array>
+    <string-array name="phrases_characters">
+        <item>Un roi avec une minuscule couronne</item>
+        <item>Une sorcière sympathique</item>
+        <item>Un ninja chargé de trop de sacs de courses</item>
+        <item>Une sirène coincée dans une baignoire</item>
+        <item>Un magicien dont les sorts se transforment toujours en légumes</item>
+        <item>Un chevalier qui a peur de son cheval</item>
+    </string-array>
+    <string-array name="phrases_everyday">
+        <item>Se brosser les dents</item>
+        <item>Attendre le bus sous la pluie</item>
+        <item>Perdre ses clés dans un immense supermarché</item>
+        <item>Essayer de plier un drap-housse</item>
+        <item>Une soirée cinéma en famille où tout le monde s\'endort à des moments différents</item>
+        <item>Un embouteillage en route vers une fête d\'anniversaire</item>
+    </string-array>
+</resources>

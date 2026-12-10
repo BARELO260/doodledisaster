@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GENERADO por server/scripts-gen-phrases.ts. No editar a mano. -->
+<resources>
+    <string-array name="phrases_animals">
+        <item>A dog wearing sunglasses</item>
+        <item>A snail winning a race</item>
+        <item>A penguin driving a bus</item>
+        <item>A giraffe stuck in an elevator</item>
+        <item>An octopus serving tea to eight guests</item>
+        <item>A flock of sheep forming a pyramid</item>
+    </string-array>
+    <string-array name="phrases_absurd">
+        <item>A flying sandwich</item>
+        <item>A rainy cloud wearing socks</item>
+        <item>A dragon afraid of its own fire</item>
+        <item>A robot learning to dance very badly</item>
+        <item>A mountain sneezing confetti during a storm</item>
+        <item>The moon asking the sun for directions</item>
+    </string-array>
+    <string-array name="phrases_movies">
+        <item>A pirate who is afraid of water</item>
+        <item>A superhero who can\'t fly</item>
+        <item>A detective chasing a runaway pizza</item>
+        <item>Astronauts having a picnic on Mars</item>
+        <item>A haunted castle where the ghosts are on strike</item>
+        <item>A secret agent trapped in a bubble bath</item>
+    </string-array>
+    <string-array name="phrases_food">
+        <item>A pizza with a smiling face</item>
+        <item>An ice cream melting in the sun</item>
+        <item>A hamburger running away from a hungry giant</item>
+        <item>A watermelon in a swimsuit</item>
+        <item>A chef fighting a giant pancake monster</item>
+        <item>A taco family on vacation at the beach</item>
+    </string-array>
+    <string-array name="phrases_objects">
+        <item>A broken umbrella</item>
+        <item>A bicycle with square wheels</item>
+        <item>A lamp reading a bedtime story</item>
+        <item>A suitcase going on holiday alone</item>
+        <item>A clock that runs out of time</item>
+        <item>A vacuum cleaner walking a tiny puppy</item>
+    </string-array>
+    <string-array name="phrases_characters">
+        <item>A king with a tiny crown</item>
+        <item>A friendly witch</item>
+        <item>A ninja carrying too many grocery bags</item>
+        <item>A mermaid stuck in a bathtub</item>
+        <item>A wizard whose spells always turn into vegetables</item>
+        <item>A knight who is afraid of his horse</item>
+    </string-array>
+    <string-array name="phrases_everyday">
+        <item>Brushing your teeth</item>
+        <item>Waiting for the bus in the rain</item>
+        <item>Losing your keys in a huge supermarket</item>
+        <item>Trying to fold a fitted sheet</item>
+        <item>A family movie night where everyone falls asleep at different times</item>
+        <item>A traffic jam on the way to a birthday party</item>
+    </string-array>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GENERADO por server/scripts-gen-phrases.ts. No editar a mano. -->
+<resources>
+    <string-array name="phrases_animals">
+        <item>Ein Hund mit Sonnenbrille</item>
+        <item>Eine Schnecke gewinnt ein Rennen</item>
+        <item>Ein Pinguin fährt einen Bus</item>
+        <item>Eine Giraffe im Aufzug eingeklemmt</item>
+        <item>Ein Oktopus serviert acht Gästen Tee</item>
+        <item>Eine Schafherde bildet eine Pyramide</item>
+    </string-array>
+    <string-array name="phrases_absurd">
+        <item>Ein fliegendes Sandwich</item>
+        <item>Eine Regenwolke mit Socken</item>
+        <item>Ein Drache mit Angst vor seinem eigenen Feuer</item>
+        <item>Ein Roboter lernt sehr schlecht tanzen</item>
+        <item>Ein Berg niest Konfetti mitten im Gewitter</item>
+        <item>Der Mond fragt die Sonne nach dem Weg</item>
+    </string-array>
+    <string-array name="phrases_movies">
+        <item>Ein Pirat mit Angst vor Wasser</item>
+        <item>Ein Superheld, der nicht fliegen kann</item>
+        <item>Ein Detektiv jagt eine entlaufene Pizza</item>
+        <item>Astronauten machen ein Picknick auf dem Mars</item>
+        <item>Ein Spukschloss, in dem die Geister streiken</item>
+        <item>Ein Geheimagent steckt in einer Schaumbadewanne fest</item>
+    </string-array>
+    <string-array name="phrases_food">
+        <item>Eine Pizza mit lachendem Gesicht</item>
+        <item>Ein Eis schmilzt in der Sonne</item>
+        <item>Ein Hamburger flieht vor einem hungrigen Riesen</item>
+        <item>Eine Wassermelone im Badeanzug</item>
+        <item>Ein Koch kämpft gegen ein Pfannkuchen-Monster</item>
+        <item>Eine Taco-Familie im Strandurlaub</item>
+    </string-array>
+    <string-array name="phrases_objects">
+        <item>Ein kaputter Regenschirm</item>
+        <item>Ein Fahrrad mit eckigen Rädern</item>
+        <item>Eine Lampe liest eine Gutenachtgeschichte vor</item>
+        <item>Ein Koffer, der allein in den Urlaub fährt</item>
+        <item>Eine Uhr, der die Zeit ausgeht</item>
+        <item>Ein Staubsauger führt einen winzigen Hund spazieren</item>
+    </string-array>
+    <string-array name="phrases_characters">
+        <item>Ein König mit winziger Krone</item>
+        <item>Eine freundliche Hexe</item>
+        <item>Ein Ninja mit zu vielen Einkaufstüten</item>
+        <item>Eine Meerjungfrau in der Badewanne</item>
+        <item>Ein Zauberer, dessen Zauber immer zu Gemüse werden</item>
+        <item>Ein Ritter, der Angst vor seinem Pferd hat</item>
+    </string-array>
+    <string-array name="phrases_everyday">
+        <item>Zähne putzen</item>
+        <item>Im Regen auf den Bus warten</item>
+        <item>Die Schlüssel in einem riesigen Supermarkt verlieren</item>
+        <item>Versuchen, ein Spannbettlaken zu falten</item>
+        <item>Ein Familienfilmabend, bei dem alle zu unterschiedlichen Zeiten einschlafen</item>
+        <item>Stau auf dem Weg zu einer Geburtstagsfeier</item>
+    </string-array>
+</resources>

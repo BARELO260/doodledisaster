@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PLACEHOLDER: reemplazar por arte final con el mismo nombre de recurso (art_mascot_home). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp" android:height="240dp" android:viewportWidth="240" android:viewportHeight="240">
+    <path android:fillColor="#FF8A00" android:strokeColor="#1B1B2F" android:strokeWidth="8"
+        android:pathData="M120,24 C176,24 216,66 216,122 C216,178 176,216 120,216 C64,216 24,178 24,122 C24,66 64,24 120,24 Z"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="#1B1B2F" android:strokeWidth="6"
+        android:pathData="M96,92 m-20,0 a20,24 0 1,0 40,0 a20,24 0 1,0 -40,0"/>
+    <path android:fillColor="#FFFFFF" android:strokeColor="#1B1B2F" android:strokeWidth="6"
+        android:pathData="M148,92 m-20,0 a20,24 0 1,0 40,0 a20,24 0 1,0 -40,0"/>
+    <path android:fillColor="#1B1B2F" android:pathData="M100,96 m-7,0 a7,9 0 1,0 14,0 a7,9 0 1,0 -14,0"/>
+    <path android:fillColor="#1B1B2F" android:pathData="M144,96 m-7,0 a7,9 0 1,0 14,0 a7,9 0 1,0 -14,0"/>
+    <path android:strokeColor="#1B1B2F" android:strokeWidth="9" android:strokeLineCap="round"
+        android:pathData="M82,150 Q120,186 158,150"/>
+</vector>
